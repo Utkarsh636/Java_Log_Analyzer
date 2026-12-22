@@ -1,0 +1,15 @@
+2026-12-21 10:00:01 INFO Server started
+2026-12-21 10:00:02 INFO Database connected
+2026-12-21 10:00:03 WARN High memory usage
+2026-12-21 10:00:04 ERROR Database connection failed
+2026-12-21 10:00:05 INFO User logged in
+2026-12-21 10:00:06 ERROR Request timed out
+2026-12-21 10:00:07 WARN High CPU usage
+2026-12-21 10:00:08 INFO File uploaded
+2026-12-21 10:00:09 ERROR Database connection failed
+2026-12-21 10:00:10 INFO User logged out
+2026-12-21 10:00:11 WARN Low disk space
+2026-12-21 10:00:12 ERROR Access denied
+2026-12-21 10:00:13 INFO Cache cleared
+2026-12-21 10:00:14 ERROR Database connection failed
+2026-12-21 10:00:15 INFO Server stopped
